@@ -1,0 +1,55 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q2_2_functional_pipeline_recursive_toolkit.py
+# Sample run
+======================================================================
+
+
+===== Functional Data Pipeline & Recursive Toolkit =====
+1. Recursive toolkit
+2. Default/keyword arguments & scope
+3. Lambda / filter / map pipeline
+4. Exit
+Enter your choice (1-4): 1
+Enter n for Fibonacci and factorial (0-20): 10
+First 11 Fibonacci numbers: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
+10! = 3628800
+Enter list of numbers for recursive sum and search: 5 3 8 1 9 2
+Recursive sum = 28.0
+Sorted list: [1.0, 2.0, 3.0, 5.0, 8.0, 9.0]
+Enter value to search: 8
+Found at index 4
+
+===== Functional Data Pipeline & Recursive Toolkit =====
+1. Recursive toolkit
+2. Default/keyword arguments & scope
+3. Lambda / filter / map pipeline
+4. Exit
+Enter your choice (1-4): 2
+Enter item price: 1000
+Default arguments (10% discount, 5% tax) : 950.00
+Keyword arguments (discount=25)          : 800.00
+Keyword arguments (tax=18, discount=0)   : 1180.00
+Local variable inside function           : 100
+Global operations_count so far           : 8
+
+===== Functional Data Pipeline & Recursive Toolkit =====
+1. Recursive toolkit
+2. Default/keyword arguments & scope
+3. Lambda / filter / map pipeline
+4. Exit
+Enter your choice (1-4): 3
+Enter a list of numbers (including negatives): -4 5 12 -7 8 3 20
+Original data          : [-4.0, 5.0, 12.0, -7.0, 8.0, 3.0, 20.0]
+Negatives removed      : [5.0, 12.0, 8.0, 3.0, 20.0]
+Even numbers           : [12.0, 8.0, 20.0]
+10% discounted values  : [4.5, 10.8, 7.2, 2.7, 18.0]
+Squares of evens       : [144.0, 64.0, 400.0]
+
+===== Functional Data Pipeline & Recursive Toolkit =====
+1. Recursive toolkit
+2. Default/keyword arguments & scope
+3. Lambda / filter / map pipeline
+4. Exit
+Enter your choice (1-4): 4
+Total operations executed: 9
+Exiting. Goodbye!

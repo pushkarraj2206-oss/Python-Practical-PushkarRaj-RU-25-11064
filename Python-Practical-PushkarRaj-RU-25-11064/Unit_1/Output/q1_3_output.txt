@@ -1,0 +1,50 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q1_3_immutable_gradebook_analytics.py
+# Sample run (includes one invalid mark entry 'abc')
+======================================================================
+
+Enter number of students: 3
+
+--- Student 1 ---
+Roll number: 101
+Name: Aarav Sharma
+Marks in subject 1 (0-100): 85
+Marks in subject 2 (0-100): 90
+Marks in subject 3 (0-100): 78
+Marks in subject 4 (0-100): 92
+
+--- Student 2 ---
+Roll number: 102
+Name: Diya Verma
+Marks in subject 1 (0-100): abc
+Invalid input. Please enter a whole number.
+Marks in subject 1 (0-100): 72
+Marks in subject 2 (0-100): 65
+Marks in subject 3 (0-100): 58
+Marks in subject 4 (0-100): 80
+
+--- Student 3 ---
+Roll number: 103
+Name: Rohan Mehta
+Marks in subject 1 (0-100): 35
+Marks in subject 2 (0-100): 48
+Marks in subject 3 (0-100): 40
+Marks in subject 4 (0-100): 52
+
+==============================================================================
+Roll  Name               M1   M2   M3   M4   Total   Percent  Grade
+==============================================================================
+101   Aarav Sharma       85   90   78   92     345    86.25%      B
+102   Diya Verma         72   65   58   80     275    68.75%      C
+103   Rohan Mehta        35   48   40   52     175    43.75%      D
+==============================================================================
+
+Class topper        : Aarav Sharma (Roll 101) - 86.25%
+Lowest scorer       : Rohan Mehta (Roll 103) - 43.75%
+Subject-wise averages:
+  Subject 1: 64.00
+  Subject 2: 67.67
+  Subject 3: 58.67
+  Subject 4: 74.67
+Students passing all subjects: 2 of 3
+Ranked list (by percentage)  : ('Aarav Sharma', 'Diya Verma', 'Rohan Mehta')

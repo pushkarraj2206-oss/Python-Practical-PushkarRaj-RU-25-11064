@@ -1,0 +1,185 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q3_1_multi_account_banking.py
+# Sample run (includes invalid account number and overdraft attempt)
+======================================================================
+
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 1
+Enter 10-digit account number: 1234567890
+Enter account holder name: Pushkar Raj
+Enter opening balance: 5000
+Account created. Total accounts: 1
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 1
+Enter 10-digit account number: 12345
+Invalid account number. It must be exactly 10 digits.
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 1
+Enter 10-digit account number: 9876543210
+Enter account holder name: Aarav Sharma
+Enter opening balance: 2000
+Account created. Total accounts: 2
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 2
+Enter account number: 1234567890
+Enter amount: 1500
+Deposited Rs. 1,500.00. New balance: Rs. 6,500.00
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 3
+Enter account number: 1234567890
+Enter amount: 10000
+Overdraft protection: insufficient funds. Available: Rs. 6,500.00
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 4
+Enter source account number: 1234567890
+Enter destination account number: 9876543210
+Enter amount: 2500
+Transferred Rs. 2,500.00 to 9876543210.
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 5
+Enter account number: 1234567890
+Account 1234567890 | Holder: Pushkar Raj | Balance: Rs. 4,000.00
+  - Account opened with Rs. 5,000.00
+  - Deposited Rs. 1,500.00 | Balance: Rs. 6,500.00
+  - Withdrew Rs. 2,500.00 | Balance: Rs. 4,000.00
+  - Transferred Rs. 2,500.00 to 9876543210
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 6
+Account 1234567890 | Holder: Pushkar Raj | Balance: Rs. 4,000.00
+Account 9876543210 | Holder: Aarav Sharma | Balance: Rs. 4,500.00
+Total accounts: 2 | Interest rate: 4.0%
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 8
+Enter account number: 1234567890
+Yearly interest at 4.0%: Rs. 160.00
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 7
+Enter new interest rate (%): 5.5
+Interest rate updated to 5.5%
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 8
+Enter account number: 1234567890
+Yearly interest at 5.5%: Rs. 220.00
+
+===== Banking Application =====
+1. Create account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. View account details & history
+6. List all accounts
+7. Update bank interest rate
+8. Show yearly interest for an account
+9. Exit
+Enter your choice (1-9): 9
+Exiting. Goodbye!

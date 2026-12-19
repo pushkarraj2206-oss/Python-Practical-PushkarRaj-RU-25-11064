@@ -1,0 +1,13 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q5_3_business_analytics_dashboard.py
+# Sample run
+======================================================================
+
+Total revenue : Rs. 6,680,000
+Total expenses: Rs. 4,690,000
+Total profit  : Rs. 1,990,000
+Best month    : Dec (profit Rs. 260,000)
+Top category  : Electronics
+Average order value: Rs. 1,372.65
+
+Files generated: business_data.csv, dashboard.png

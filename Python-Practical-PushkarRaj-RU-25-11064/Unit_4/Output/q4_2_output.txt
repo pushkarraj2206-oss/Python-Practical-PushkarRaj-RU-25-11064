@@ -1,0 +1,25 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q4_2_csv_to_json_xml_html_pipeline.py
+# Sample run
+======================================================================
+
+Overall statistics: {'count': 12, 'mean': 67.67, 'min': 35.0, 'max': 94.0}
+
+Branch-wise statistics
+Branch    Count     Mean    Min    Max
+CSE           4    76.25     38     94
+ECE           3    53.33     35     67
+ME            3    65.67     45     79
+CIVIL         2    75.00     62     88
+
+Records with Score >= 60 and Status = Pass: 8
+   1  Aarav Sharma   CSE     82
+   2  Diya Verma     CSE     91
+   4  Sneha Iyer     ECE     67
+   6  Ishita Das     ME      73
+   8  Anika Joshi    CIVIL   88
+   9  Arjun Nair     CIVIL   62
+  11  Yash Gupta     ME      79
+  12  Tanvi Rao      CSE     94
+
+Files generated: students.csv, students_cleaned.json, students_cleaned.xml, students_report.html

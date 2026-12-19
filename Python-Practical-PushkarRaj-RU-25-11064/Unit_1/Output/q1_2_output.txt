@@ -1,0 +1,72 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q1_2_text_forensics_password_auditor.py
+# Sample run 1 (strong password)
+======================================================================
+
+Enter a multi-word paragraph: Madam Anna saw 12 cars! Call me at 9876543210 or mail pushkar.raj@rungta.org. Did you see a level racecar?
+Enter a candidate password: Rungta@2026Py
+
+==================================================
+TEXT FORENSICS REPORT
+==================================================
+Word count        : 18
+Sentence count    : 3
+
+Character breakdown
+  Uppercase letters : 4
+  Lowercase letters : 67
+  Digits            : 12
+  Special symbols   : 6
+  Spaces            : 17
+
+Palindrome words  : madam, anna, did, level, racecar
+Reversed words    : madaM annA was 21 srac llaC em ta 0123456789 ro liam gro.atgnur@jar.rakhsup diD uoy ees a level racecar
+Masked preview    : Madam Anna saw 12 cars! Call me at ******3210 or mail p**********@rungta.org. Did you see a level racecar?
+
+==================================================
+PASSWORD POLICY AUDIT
+==================================================
+  [PASS] Length of at least 10 characters
+  [PASS] Contains both uppercase and lowercase letters
+  [PASS] Contains at least one digit
+  [PASS] Contains at least one symbol
+  [PASS] Contains no spaces
+
+Strength score: 5/5 (Very Strong)
+
+
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q1_2_text_forensics_password_auditor.py
+# Sample run 2 (weak password)
+======================================================================
+
+Enter a multi-word paragraph: hello world this is a test
+Enter a candidate password: abc 12
+
+==================================================
+TEXT FORENSICS REPORT
+==================================================
+Word count        : 6
+Sentence count    : 1
+
+Character breakdown
+  Uppercase letters : 0
+  Lowercase letters : 21
+  Digits            : 0
+  Special symbols   : 0
+  Spaces            : 5
+
+Palindrome words  : None
+Reversed words    : olleh dlrow siht si a tset
+Masked preview    : hello world this is a test
+
+==================================================
+PASSWORD POLICY AUDIT
+==================================================
+  [FAIL] Length of at least 10 characters
+  [FAIL] Contains both uppercase and lowercase letters
+  [PASS] Contains at least one digit
+  [FAIL] Contains at least one symbol
+  [FAIL] Contains no spaces
+
+Strength score: 1/5 (Very Weak)

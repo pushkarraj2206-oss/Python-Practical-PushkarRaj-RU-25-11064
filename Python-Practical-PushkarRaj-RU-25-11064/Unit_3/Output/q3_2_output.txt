@@ -1,0 +1,25 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q3_2_university_employee_payroll.py
+# Sample run
+======================================================================
+
+================================================================================
+                 MONTHLY PAYROLL REPORT - UNIVERSITY
+================================================================================
+ID      Name                Department      Type          Salary (Rs.)
+--------------------------------------------------------------------------------
+E101    Dr. Anita Sharma    Computer Sc.    Full-Time       122,200.00
+E102    Prof. Rahul Verma   Mathematics     Full-Time       102,540.00
+E103    Meera Nair          Administration  Full-Time        59,250.00
+E201    Karan Patel         Physics         Part-Time        49,600.00
+E202    Sneha Iyer          English         Part-Time        31,200.00
+E301    Aman Gupta          Computer Sc.    Intern           11,040.00
+E302    Riya Das            Library         Intern            8,500.00
+--------------------------------------------------------------------------------
+TOTAL MONTHLY EXPENDITURE                                             384,330.00
+================================================================================
+
+Expenditure by employee type
+  Full-Time   : Rs.   283,990.00
+  Part-Time   : Rs.    80,800.00
+  Intern      : Rs.    19,540.00

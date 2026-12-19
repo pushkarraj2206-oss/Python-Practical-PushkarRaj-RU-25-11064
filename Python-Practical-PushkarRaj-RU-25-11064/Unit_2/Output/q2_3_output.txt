@@ -1,0 +1,187 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q2_3_fault_tolerant_scientific_calculator.py
+# Sample run (includes division by zero, negative sqrt, log(0), tan(90))
+======================================================================
+
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 1
+Enter first number: 12.5
+Enter second number: 7.5
+Result: 20.0
+[Audit] Attempted: 1 | Successful: 1 | Failed: 0
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 4
+Enter first number: 10
+Enter second number: 0
+Error: Division by zero is not allowed.
+[Audit] Attempted: 2 | Successful: 1 | Failed: 1
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 6
+Enter first number: -9
+Error: Cannot take the square root of a negative number.
+[Audit] Attempted: 3 | Successful: 1 | Failed: 2
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 6
+Enter first number: 144
+Result: 12.0
+[Audit] Attempted: 4 | Successful: 2 | Failed: 2
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 7
+Enter first number: 0
+Error: Invalid input or math domain error (math domain error).
+[Audit] Attempted: 5 | Successful: 2 | Failed: 3
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 8
+Enter first number: 30
+Result: 0.5
+[Audit] Attempted: 6 | Successful: 3 | Failed: 3
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 10
+Enter first number: 90
+Error: Tangent is undefined at this angle.
+[Audit] Attempted: 7 | Successful: 3 | Failed: 4
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 5
+Enter first number: 2
+Enter second number: 10
+Result: 1024.0
+[Audit] Attempted: 8 | Successful: 4 | Failed: 4
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 11
+1. Addition(12.5, 7.5) = 20.0
+2. Square root(144.0) = 12.0
+3. Sine (degrees)(30.0) = 0.5
+4. Power(2.0, 10.0) = 1024.0
+
+===== Scientific Calculator =====
+ 1. Addition
+ 2. Subtraction
+ 3. Multiplication
+ 4. Division
+ 5. Power
+ 6. Square root
+ 7. Logarithm (natural)
+ 8. Sine (degrees)
+ 9. Cosine (degrees)
+10. Tangent (degrees)
+11. Show calculation history
+12. Exit
+Enter your choice (1-12): 12
+Exiting calculator. Goodbye!

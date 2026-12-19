@@ -1,0 +1,32 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q5_2_student_performance_charts.py
+# Sample run
+======================================================================
+
+Student performance data (first 8 rows):
+   Student  Mathematics  Physics  Chemistry  English  Computer Science  Total  Percentage Grade
+Student 01           70       78         72       83                65    368        73.6     C
+Student 02           96       97         86       83               100    462        92.4     A
+Student 03           34       29         33       25                32    153        30.6     F
+Student 04           91       98        100       93               100    482        96.4     A
+Student 05           55       61         52       62                64    294        58.8     D
+Student 06           47       47         60       60                39    253        50.6     D
+Student 07           58       35         43       47                50    233        46.6     D
+Student 08           35       38         44       38                38    193        38.6     F
+
+Subject averages:
+ Mathematics         66.75
+Physics             64.88
+Chemistry           65.17
+English             67.17
+Computer Science    66.79
+
+Grade distribution:
+ Grade
+A    5
+B    6
+C    4
+D    5
+F    4
+
+Files generated: student_marks.csv, bar_chart_subject_averages.png, pie_chart_grade_distribution.png, histogram_percentages.png

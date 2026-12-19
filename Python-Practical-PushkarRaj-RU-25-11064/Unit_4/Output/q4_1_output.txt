@@ -1,0 +1,26 @@
+# Name: Pushkar Raj | Roll Number (ERP): RU-25-11064
+# Program: q4_1_log_analyzer_report_generator.py
+# Sample run
+======================================================================
+
+=============================================
+          SERVER LOG ANALYSIS REPORT
+=============================================
+Source file      : server.log
+Total lines      : 24
+Total words      : 188
+Total characters : 1506
+
+Severity counts
+  INFO    : 12
+  WARNING : 3
+  ERROR   : 9
+
+Top 5 most frequent words (log messages)
+  1. request         10
+  2. on              7
+  3. database        7
+  4. connection      7
+  5. for             7
+
+Files generated: server.log, report.txt, audit.txt
